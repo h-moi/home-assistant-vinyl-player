@@ -23,7 +23,7 @@ A cool, ready-to-go, full-size spinning vinyl record you drop straight onto any 
   - **V2** — a fixed warm light stays still on the right while the record spins underneath.
 - Use it directly on a dashboard, or it appears automatically inside the popup of the trigger card.
 
-![Vinyl player card in action](screenshots/Animation-card-6.gif)
+![Vinyl player card in action](screenshots/Animation.gif)
 
 ### 2 · Vinyl Media Trigger Card (compact)
 
@@ -35,7 +35,7 @@ A super-minimalistic album-art trigger home.
 - **Tap the card** and it presents "music mode" — a popup where the currently playing track takes over the entire dashboard.
 - One card for the whole day; the big player only appears when you actually want it.
 
-![Trigger card in action](screenshots/Animation.gif)
+![Trigger card in action](screenshots/Animation-card-6.gif)
 
 ---
 
