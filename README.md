@@ -4,7 +4,7 @@ Super-minimal, plug &amp; play cards for Home Assistant that turn your boring me
 
 Two cards, one aesthetic. No bloated setup, no endless options, no dashboards full of config you'll forget what does what.
 
-![Vinyl player card in action](screenshots/Animation.gif)
+![Vinyl player card in action](screenshots/Animation-card-7.gif)
 
 ---
 
@@ -35,7 +35,7 @@ A super-minimalistic album-art trigger home.
 - **Tap the card** and it presents "music mode" — a popup where the currently playing track takes over the entire dashboard.
 - One card for the whole day; the big player only appears when you actually want it.
 
-![Trigger card in action](screenshots/Animation-card-7.gif)
+![Trigger card in action](screenshots/Animation.gif)
 
 ---
 
