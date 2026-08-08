@@ -51,6 +51,16 @@ A super-minimalistic album-art trigger home.
 
 ---
 
+## Prerequisites
+
+- **Home Assistant** (2024.7 or newer).
+- A **`media_player` entity** with controls support (Spotify, Apple Music, Alexa Media Player, Sonos, Roon, etc.).
+- **No extra cards or integrations are required.** These cards do not depend on card-mod, mushroom, layout cards, or any other custom component — just Home Assistant's built-in media player services.
+
+Album artwork: the cards use the media player's built-in `entity_picture` attribute, which Home Assistant already populates for most integrations (including Alexa Media Player — no extra configuration needed). If a device reports no album art, the card gracefully falls back to a vinyl gradient and shows the track title/artist from the media entity instead.
+
+---
+
 ## Installation
 
 ### HACS (recommended)
