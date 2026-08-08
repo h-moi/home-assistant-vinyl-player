@@ -10,19 +10,7 @@ Two cards, one aesthetic. No bloated setup, no endless options, no dashboards fu
 
 ## Cards
 
-### 1 · Vinyl Media Trigger Card (compact)
-
-A super-minimalistic album-art trigger home.
-
-- Compact, fits in **2 rows** of dashboard height.
-- Shows the album artwork, the track name and the artist.
-- Built-in music controls: **previous / play-pause / next**.
-- **Tap the card** and it presents "music mode" — a popup where the currently playing track takes over the entire dashboard.
-- One card for the whole day; the big player only appears when you actually want it.
-
-![Trigger card in action](screenshots/Animation-card-7.gif)
-
-### 2️⃣ Vinyl Player Card (full size)
+### 1 · Vinyl Player Card (full size)
 
 A cool, ready-to-go, full-size spinning vinyl record you drop straight onto any dashboard.
 
@@ -36,6 +24,18 @@ A cool, ready-to-go, full-size spinning vinyl record you drop straight onto any 
 - Use it directly on a dashboard, or it appears automatically inside the popup of the trigger card.
 
 ![Vinyl player card in action](screenshots/Animation-card-6.gif)
+
+### 2 · Vinyl Media Trigger Card (compact)
+
+A super-minimalistic album-art trigger home.
+
+- Compact, fits in **2 rows** of dashboard height.
+- Shows the album artwork, the track name and the artist.
+- Built-in music controls: **previous / play-pause / next**.
+- **Tap the card** and it presents "music mode" — a popup where the currently playing track takes over the entire dashboard.
+- One card for the whole day; the big player only appears when you actually want it.
+
+![Trigger card in action](screenshots/Animation-card-7.gif)
 
 ---
 
@@ -92,8 +92,8 @@ resources:
 
 | Card type | Description |
 | --- | --- |
-| `custom:vinyl-media-trigger-card` | Compact trigger card; tap to open the full player popup. |
 | `custom:vinyl-player-card` | The full spinning-record player. |
+| `custom:vinyl-media-trigger-card` | Compact trigger card; tap to open the full player popup. |
 
 Both cards are configured from the Home Assistant card editor (or YAML):
 
